@@ -1,0 +1,8 @@
+﻿{
+  "appId": "com.quynh.kehoach",
+  "appName": "Ke Hoach Hoc Tap",
+  "webDir": "www",
+  "plugins": {
+    "LocalNotifications": { "smallIcon": "ic_stat_notify", "iconColor": "#2563EB" }
+  }
+}

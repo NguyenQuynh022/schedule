@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Ke Hoach Hoc Tap</string>
+    <string name="title_activity_main">Ke Hoach Hoc Tap</string>
+    <string name="package_name">com.quynh.kehoach</string>
+    <string name="custom_url_scheme">com.quynh.kehoach</string>
+</resources>

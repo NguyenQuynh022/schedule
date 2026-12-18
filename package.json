@@ -1,0 +1,19 @@
+{
+    "name": "visual-broad",
+    "version": "1.0.0",
+    "description": "",
+    "main": "app.js",
+    "scripts": {
+        "sync": "npx cap sync android",
+        "apk": "npx cap sync android && cd android && gradlew assembleDebug"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@capacitor/android": "^8.7.1",
+        "@capacitor/cli": "^8.7.1",
+        "@capacitor/core": "^8.7.1",
+        "@capacitor/local-notifications": "^8.3.1"
+    }
+}

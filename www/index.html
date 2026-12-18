@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<link rel="icon" id="favIcon" href="logo.png"><title>Kế hoạch Học tập</title>
+<link rel="stylesheet" href="style.css?v=20261216j"></head>
+<body>
+<header>
+  <div class="hrow">
+    <div class="logoWrap" id="logoBtn" title="Bấm để đổi ảnh"><img id="appLogo" src="logo.png" alt=""><i>✎</i></div>
+    <div><h1 id="appTitle"></h1><div class="sub" id="phase"></div></div>
+    <div class="goal"><div id="goalTxt"></div><div class="bar"><i id="goalBar"></i></div></div>
+    <div class="hbtns">
+      <button class="primary" id="btnPaste"></button>
+      <button id="btnLang">VI/EN</button>
+      <button id="btnWide"></button>
+    </div>
+  </div>
+  <div id="taskbar" class="taskbar"></div>
+  <nav id="tabs"></nav>
+</header>
+<main id="view"></main>
+<footer id="copy"><span class="cp">©</span> Bản quyền này thuộc về NT Diễm Quỳnh</footer>
+<div id="toasts"></div>
+<div id="modal" class="modal hidden"><div class="box" id="modalBox"></div></div>
+<div id="splash"><b>Kế hoạch học tập</b></div>
+<script src="app.js?v=20261216j"></script><script>setTimeout(function(){var s=document.getElementById("splash");if(s)s.classList.add("off")},1400)</script>
+</body></html>
